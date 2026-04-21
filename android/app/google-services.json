@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "120577427608",
+    "firebase_url": "https://smartparkingapp-3dce8-default-rtdb.firebaseio.com",
+    "project_id": "smartparkingapp-3dce8",
+    "storage_bucket": "smartparkingapp-3dce8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:120577427608:android:5e780d59675e9f6c2fe8ed",
+        "android_client_info": {
+          "package_name": "com.example.smartparking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7G7k2HBkD7X9-4My1e0CkmCErVmhpL4w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
